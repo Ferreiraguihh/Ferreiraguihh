@@ -112,7 +112,6 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ferreiraguihh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Guilherme's GitHub stats" height="180em"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ferreiraguihh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180em"/>
 </div>
 
 <br/>
